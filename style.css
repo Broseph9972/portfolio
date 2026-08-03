@@ -116,9 +116,44 @@ a:hover {
 	font-weight: 700;
 }
 
+.placeholder-item {
+	max-width: min(720px, 100%);
+	margin: 0 auto 14px;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+	padding-bottom: 10px;
+}
+
+.placeholder-item summary {
+	cursor: pointer;
+	list-style: none;
+	font-weight: 700;
+	padding: 12px 0;
+}
+
+.placeholder-item summary::-webkit-details-marker {
+	display: none;
+}
+
+.placeholder-item p {
+	margin: 0 0 8px;
+	box-shadow: none;
+	background: transparent;
+	padding: 0;
+}
+
 img {
 	height: auto;
 	border-radius: 0;
+	border: 1px solid rgba(255, 255, 255, 0.14);
+	box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32);
+}
+
+iframe {
+	display: block;
+	width: min(720px, 100%);
+	height: auto;
+	aspect-ratio: 16 / 9;
+	margin: 12px auto 0;
 	border: 1px solid rgba(255, 255, 255, 0.14);
 	box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32);
 }
